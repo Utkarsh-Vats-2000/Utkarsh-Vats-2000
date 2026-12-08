@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Utkarsh Vats</h1>
 
-- 📝 First year Mtech Robotics & Autonomous Systems student at [IISc Bangalore, India](https://iisc.ac.in/)
+- 📝 Second year Mtech Robotics & Autonomous Systems student at [IISc Bangalore, India](https://iisc.ac.in/)
 
 - 📫 Contact **utk8273@gmail.com**
 
